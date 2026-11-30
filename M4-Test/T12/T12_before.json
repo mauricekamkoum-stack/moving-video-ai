@@ -1,0 +1,24 @@
+{
+    "total_photos_tested": 1,
+    "grand_total_volume_m3": 0.03,
+    "results": [
+        {
+            "filename": "WhatsApp Image 2026-11-28 at 01.03.20 (1).jpeg",
+            "status": "success",
+            "extracted_data": {
+                "items": [
+                    {
+                        "name": "basin",
+                        "dimensions_cm": {
+                            "length": 42,
+                            "width": 38,
+                            "height": 16
+                        },
+                        "volume_m3": 0.03
+                    }
+                ],
+                "photo_total_volume_m3": 0.03
+            }
+        }
+    ]
+}

@@ -1,0 +1,42 @@
+{
+    "total_photos_tested": 1,
+    "grand_total_volume_m3": 0.39,
+    "results": [
+        {
+            "filename": "WhatsApp Image 2026-11-28 at 01.03.21 (3).jpeg",
+            "status": "success",
+            "extracted_data": {
+                "items": [
+                    {
+                        "name": "yellow bin",
+                        "dimensions_cm": {
+                            "length": 45,
+                            "width": 40,
+                            "height": 70
+                        },
+                        "volume_m3": 0.13
+                    },
+                    {
+                        "name": "red bin",
+                        "dimensions_cm": {
+                            "length": 45,
+                            "width": 40,
+                            "height": 70
+                        },
+                        "volume_m3": 0.13
+                    },
+                    {
+                        "name": "green bin",
+                        "dimensions_cm": {
+                            "length": 45,
+                            "width": 40,
+                            "height": 70
+                        },
+                        "volume_m3": 0.13
+                    }
+                ],
+                "photo_total_volume_m3": 0.39
+            }
+        }
+    ]
+}

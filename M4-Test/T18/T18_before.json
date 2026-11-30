@@ -1,0 +1,33 @@
+{
+    "total_photos_tested": 1,
+    "grand_total_volume_m3": 2.84,
+    "results": [
+        {
+            "filename": "WhatsApp Image 2026-11-28 at 01.03.21.jpeg",
+            "status": "success",
+            "extracted_data": {
+                "items": [
+                    {
+                        "name": "sofa",
+                        "dimensions_cm": {
+                            "length": 210,
+                            "width": 90,
+                            "height": 75
+                        },
+                        "volume_m3": 1.42
+                    },
+                    {
+                        "name": "sofa",
+                        "dimensions_cm": {
+                            "length": 210,
+                            "width": 90,
+                            "height": 75
+                        },
+                        "volume_m3": 1.42
+                    }
+                ],
+                "photo_total_volume_m3": 2.84
+            }
+        }
+    ]
+}

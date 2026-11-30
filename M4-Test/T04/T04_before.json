@@ -1,0 +1,42 @@
+{
+    "total_photos_tested": 1,
+    "grand_total_volume_m3": 1.04,
+    "results": [
+        {
+            "filename": "WhatsApp Image 2026-11-28 at 01.03.21 (7).jpeg",
+            "status": "success",
+            "extracted_data": {
+                "items": [
+                    {
+                        "name": "pot",
+                        "dimensions_cm": {
+                            "length": 45,
+                            "width": 42,
+                            "height": 28
+                        },
+                        "volume_m3": 0.05
+                    },
+                    {
+                        "name": "bowl",
+                        "dimensions_cm": {
+                            "length": 40,
+                            "width": 40,
+                            "height": 20
+                        },
+                        "volume_m3": 0.03
+                    },
+                    {
+                        "name": "table",
+                        "dimensions_cm": {
+                            "length": 160,
+                            "width": 80,
+                            "height": 75
+                        },
+                        "volume_m3": 0.96
+                    }
+                ],
+                "photo_total_volume_m3": 1.04
+            }
+        }
+    ]
+}

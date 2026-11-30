@@ -1,0 +1,60 @@
+{
+    "total_photos_tested": 3,
+    "grand_total_volume_m3": 0.41,
+    "results": [
+        {
+            "filename": "WhatsApp Image 2026-11-28 at 01.03.20 (1).jpeg",
+            "status": "success",
+            "extracted_data": {
+                "items": [
+                    {
+                        "name": "basin",
+                        "dimensions_cm": {
+                            "length": 42,
+                            "width": 38,
+                            "height": 18
+                        },
+                        "volume_m3": 0.03
+                    }
+                ],
+                "photo_total_volume_m3": 0.03
+            }
+        },
+        {
+            "filename": "WhatsApp Image 2026-11-28 at 01.03.21 (11).jpeg",
+            "status": "success",
+            "extracted_data": {
+                "items": [
+                    {
+                        "name": "chair",
+                        "dimensions_cm": {
+                            "length": 55,
+                            "width": 60,
+                            "height": 76
+                        },
+                        "volume_m3": 0.25
+                    }
+                ],
+                "photo_total_volume_m3": 0.25
+            }
+        },
+        {
+            "filename": "WhatsApp Image 2026-11-28 at 01.03.21 (5).jpeg",
+            "status": "success",
+            "extracted_data": {
+                "items": [
+                    {
+                        "name": "Trash can",
+                        "dimensions_cm": {
+                            "length": 45,
+                            "width": 40,
+                            "height": 70
+                        },
+                        "volume_m3": 0.13
+                    }
+                ],
+                "photo_total_volume_m3": 0.13
+            }
+        }
+    ]
+}

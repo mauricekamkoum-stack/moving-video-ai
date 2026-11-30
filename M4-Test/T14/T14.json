@@ -1,0 +1,60 @@
+{
+    "total_photos_tested": 1,
+    "grand_total_volume_m3": 2.18,
+    "results": [
+        {
+            "filename": "WhatsApp Image 2026-11-28 at 01.03.20.jpeg",
+            "status": "success",
+            "extracted_data": {
+                "items": [
+                    {
+                        "name": "table",
+                        "dimensions_cm": {
+                            "length": 180,
+                            "width": 90,
+                            "height": 75
+                        },
+                        "volume_m3": 1.215
+                    },
+                    {
+                        "name": "chair",
+                        "dimensions_cm": {
+                            "length": 55,
+                            "width": 55,
+                            "height": 80
+                        },
+                        "volume_m3": 0.242
+                    },
+                    {
+                        "name": "chair",
+                        "dimensions_cm": {
+                            "length": 55,
+                            "width": 55,
+                            "height": 80
+                        },
+                        "volume_m3": 0.242
+                    },
+                    {
+                        "name": "chair",
+                        "dimensions_cm": {
+                            "length": 55,
+                            "width": 55,
+                            "height": 80
+                        },
+                        "volume_m3": 0.242
+                    },
+                    {
+                        "name": "chair",
+                        "dimensions_cm": {
+                            "length": 55,
+                            "width": 55,
+                            "height": 80
+                        },
+                        "volume_m3": 0.242
+                    }
+                ],
+                "photo_total_volume_m3": 2.183
+            }
+        }
+    ]
+}

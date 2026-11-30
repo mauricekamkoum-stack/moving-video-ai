@@ -1,0 +1,24 @@
+{
+    "total_photos_tested": 1,
+    "grand_total_volume_m3": 0.28,
+    "results": [
+        {
+            "filename": "WhatsApp Image 2026-11-28 at 01.03.21 (9).jpeg",
+            "status": "success",
+            "extracted_data": {
+                "items": [
+                    {
+                        "name": "chair",
+                        "dimensions_cm": {
+                            "length": 55,
+                            "width": 60,
+                            "height": 85
+                        },
+                        "volume_m3": 0.28
+                    }
+                ],
+                "photo_total_volume_m3": 0.28
+            }
+        }
+    ]
+}

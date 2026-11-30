@@ -1,0 +1,60 @@
+{
+    "total_photos_tested": 2,
+    "grand_total_volume_m3": 2.23,
+    "results": [
+        {
+            "filename": "WhatsApp Image 2026-11-28 at 01.03.21 (7).jpeg",
+            "status": "success",
+            "extracted_data": {
+                "items": [
+                    {
+                        "name": "table",
+                        "dimensions_cm": {
+                            "length": 160,
+                            "width": 80,
+                            "height": 75
+                        },
+                        "volume_m3": 0.96
+                    }
+                ],
+                "photo_total_volume_m3": 0.96
+            }
+        },
+        {
+            "filename": "WhatsApp Image 2026-11-28 at 01.03.21 (6).jpeg",
+            "status": "success",
+            "extracted_data": {
+                "items": [
+                    {
+                        "name": "chair",
+                        "dimensions_cm": {
+                            "length": 55,
+                            "width": 55,
+                            "height": 78
+                        },
+                        "volume_m3": 0.24
+                    },
+                    {
+                        "name": "table",
+                        "dimensions_cm": {
+                            "length": 140,
+                            "width": 75,
+                            "height": 75
+                        },
+                        "volume_m3": 0.79
+                    },
+                    {
+                        "name": "chair",
+                        "dimensions_cm": {
+                            "length": 55,
+                            "width": 55,
+                            "height": 78
+                        },
+                        "volume_m3": 0.24
+                    }
+                ],
+                "photo_total_volume_m3": 1.27
+            }
+        }
+    ]
+}
